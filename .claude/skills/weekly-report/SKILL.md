@@ -31,13 +31,13 @@ day-by-day section, but don't score them. Weeks before 23 Nov used four goals.
 
 - Goal: **83.0 kg by 31 December 2026**.
 - Readings so far: 87.9 kg (Mon 2 Nov), 87.0 kg (Mon 9 Nov), 87.1 kg (Thu 12 Nov),
-  86.8 kg (Mon 16 Nov). Add new readings here when the user gives them.
+  86.8 kg (Mon 16 Nov), 86.3 kg (Mon 23 Nov). Add new readings here when the user gives them.
 - Original plan from 9 Nov: about 540 g a week. Monday targets:
   16 Nov 86.5 · 23 Nov 85.9 · 30 Nov 85.4 · 7 Dec 84.8 · 14 Dec 84.3 · 21 Dec 83.8 ·
   28 Dec 83.2 · 31 Dec 83.0.
-- On 16 Nov the user was 0.3 kg behind (86.8 vs 86.5). Required pace from 86.8 kg is now
-  about **590 g a week** (84 g a day, ~650 kcal/day deficit). If the user is behind,
-  recalculate from the latest weight.
+- On 23 Nov the user was 0.4 kg behind (86.3 vs 85.9). Required pace from 86.3 kg is now
+  about **610 g a week** (87 g a day, ~670 kcal/day deficit); catch-up target for Mon 30 Nov
+  is **85.7 kg**. If the user is behind, recalculate from the latest weight.
 - User profile: 33 years, 175 cm. Estimated maintenance about 2,500–2,800 kcal/day.
 - Remind them that day-to-day swings of 0.5–2 kg are water/salt; compare Monday weigh-ins.
 
@@ -87,6 +87,8 @@ Publish a new Artifact each week, titled `Weekly Goals D–D Mon` (e.g. `Weekly 
 5. Mention in the reply how many cards moved.
 
 Moved on 22 Nov 2026: 4–15 Nov (3 Nov was already gone from Tasks).
+Moved on 29 Nov 2026 (Sunday evening): 16–28 Nov. The 29 Nov card stayed in Tasks because
+the user was still logging that day; move it on the next run.
 
 ## Past reports
 
@@ -95,5 +97,6 @@ Moved on 22 Nov 2026: 4–15 Nov (3 Nov was already gone from Tasks).
 | 2–8 Nov 2026 | 109% (run 100, walk 136, train 100, game dev 100) | https://claude.ai/artifact/4kzZkmKX3y96hBGaCEvAd9 |
 | 9–15 Nov 2026 | 85% (run 100, walk 101, train 100, game dev 40) | https://claude.ai/artifact/UNJH8zVWPmSbyiNEWBbUsj |
 | 16–22 Nov 2026 | 101% (run 100, walk 105, train 100, game dev 100) | https://claude.ai/artifact/H2HMz5bVHyccBHNt63cDk4 |
+| 23–29 Nov 2026 | 101% (walk 103, train 100, game dev 100; no running goal) | https://claude.ai/artifact/D88WHZJDKcDKuaiBvsUf9y |
 
-Add each new week to this table. Average calories: 2–8 Nov 1,736 kcal/day; 9–15 Nov 1,923 kcal/day; 16–22 Nov 1,865 kcal/day (daily limit 1,800).
+Add each new week to this table. Average calories: 2–8 Nov 1,736 kcal/day; 9–15 Nov 1,923 kcal/day; 16–22 Nov 1,865 kcal/day; 23–29 Nov 1,846 kcal/day (daily limit 1,800; 1,455 on 26–29 Nov).
