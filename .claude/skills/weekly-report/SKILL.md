@@ -1,6 +1,6 @@
 ---
 name: weekly-report
-description: Build the user's weekly goals report (HTML page) from their Trello day cards - goal progress for running, walking, training and game dev, calories, and weight vs the 83 kg goal - and move past weeks' day cards from Tasks to Achievements. Use when the user asks for "the report", "weekly report", "репорт", "отчет за седмицата", how they did against their goals this week, or to tidy last week's cards.
+description: Build the user's weekly goals report (HTML page) from their Trello day cards - goal progress for walking, training and game dev, calories, and weight vs the 83 kg goal - and move past weeks' day cards from Tasks to Achievements. Use when the user asks for "the report", "weekly report", "репорт", "отчет за седмицата", how they did against their goals this week, or to tidy last week's cards.
 ---
 
 # Weekly goals report
@@ -16,13 +16,16 @@ update the table here (and commit the skill).
 
 | Goal | Target | How to measure |
 |---|---|---|
-| Run | **2 × 5 km** | Count running items in `Workouts`; % = runs ÷ 2 (or km ÷ 10) |
-| Walk | **29 km** in the week (since 23 Nov 2026; was 20,000 steps) | Sum km of walking items; steps-only walks ÷ 1,505 steps/km |
+| Walk | **29 km** in the week (since 23 Nov 2026; was 20,000 steps; the extra km replace the running goal) | Sum km of walking items; steps-only walks ÷ 1,505 steps/km |
 | Train | **7 muscle groups**: abs, chest, triceps, biceps, back, legs, shoulders | Each group counts once if trained any day (squats = legs) |
 | Game dev | **5 hours** | Sum hours in the `Game Dev` checklists |
 
-**Overall score** = average of the four goal percentages, **not capped at 100%** (the user
+**Overall score** = average of the three goal percentages, **not capped at 100%** (the user
 wants going over a goal to count, e.g. 136% walking).
+
+The running goal (2 × 5 km) was **removed on 29 Nov 2026**, starting with the week of
+23–29 Nov; the user replaced it with more walking. Runs, if any, still show in the
+day-by-day section, but don't score them. Weeks before 23 Nov used four goals.
 
 ## Weight goal
 
@@ -54,11 +57,11 @@ wants going over a goal to count, e.g. 136% walking).
 
 Write one self-contained HTML page (light + dark theme, phone-friendly), in this order:
 1. Header: ring with the overall %, week dates, one-sentence summary.
-2. Four goal cards (run, walk, train, game dev) with %, detail line, bar, "✓ Goal hit"
+2. Three goal cards (walk, train, game dev) with %, detail line, bar, "✓ Goal hit"
    badge or what's missing.
 3. Training: the 7 muscle groups, each with the day it was trained (or "Not done").
 4. Steps: a bar per day that had walks.
-5. Day by day: each day's calories and chips for runs, walks, training, game dev.
+5. Day by day: each day's calories and chips for walks, runs (if any), training, game dev.
 6. Calories: daily average, week total, workout calories burned, change vs last week's
    average, bars per day. Mark an unfinished day ("so far").
 7. Weight: latest, change, goal, still to lose, status pill, table of Monday targets vs

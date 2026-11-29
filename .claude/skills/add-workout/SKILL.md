@@ -1,6 +1,6 @@
 ---
 name: add-workout
-description: Log a workout to today's Trello day card in a "Workouts" checklist, with calories burned, and report today's and this week's totals (calories burned, steps walked, km run). Use whenever the user asks to add/log a workout or exercise (e.g. "add workout walking 30 min", "log chest workout", "add running 5 km", "triceps workout", "add workout 3000 steps").
+description: Log a workout to today's Trello day card in a "Workouts" checklist, with calories burned, and report today's and this week's totals (calories burned, km walked). Use whenever the user asks to add/log a workout or exercise (e.g. "add workout walking 30 min", "log chest workout", "add running 5 km", "triceps workout", "add workout 3000 steps").
 ---
 
 # Add workout
@@ -79,7 +79,8 @@ Rules:
    - **Km walked today** and **this week**: sum the km of all walking items. If an item
      has only steps, convert with 1,505 steps per km. (The user tracks walking in **km**, not
      steps, since 25 Nov 2026. Weekly walking goal: **29 km**.)
-   - **Km run today** and **this week**: sum the km of all running items.
+   - Running is no longer a goal (removed 29 Nov 2026). If the user logs a run, still
+     count its calories, and add a `Running today` / `Running this week` row only then.
 
 5. **Reply with ONLY this table and the card link.** No intro, no commentary. Always
    include every row below (show 0 when there is nothing yet), with today's rows first:
@@ -89,10 +90,8 @@ Rules:
    | Walking – 5038 steps | about 212 kcal |
    | **Burned today (11 November 2026)** | **1,094 kcal** |
    | **Walked today** | **5.3 km** |
-   | **Running today** | **5 km** |
    | **Burned this week (9–15 Nov)** | **2,104 kcal** |
    | **Walked this week** | **9.3 of 29 km** |
-   | **Running this week** | **10 km** |
 
    [11 November 2026](https://trello.com/c/...)
 
