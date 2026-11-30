@@ -39,7 +39,9 @@ day-by-day section, but don't score them. Weeks before 23 Nov used four goals.
   Required pace from 85.4 kg is about **545 g a week** (~600 kcal/day deficit); next target
   Mon 7 Dec 84.8 kg. If the user falls behind, recalculate from the latest weight.
 - User profile: 33 years, 175 cm. Estimated maintenance about 2,500–2,800 kcal/day.
-- Remind them that day-to-day swings of 0.5–2 kg are water/salt; compare Monday weigh-ins.
+- Do **not** call the user's weight loss "water weight" or add water/salt caveats. They have
+  been dieting steadily since early November and the weekly drops are real progress. Just
+  compare Monday weigh-ins.
 
 ## Where the data is
 
@@ -65,7 +67,7 @@ Write one self-contained HTML page (light + dark theme, phone-friendly), in this
 6. Calories: daily average, week total, workout calories burned, change vs last week's
    average, bars per day. Mark an unfinished day ("so far").
 7. Weight: latest, change, goal, still to lose, status pill, table of Monday targets vs
-   actual readings, note on daily swings.
+   actual readings.
 8. Next week / still open: what's missing.
 9. Footer: where the data came from and how the score is calculated.
 
