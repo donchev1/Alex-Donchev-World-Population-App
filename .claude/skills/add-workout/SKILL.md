@@ -92,8 +92,16 @@ Rules:
    | **Walked today** | **5.3 km** |
    | **Burned this week (9–15 Nov)** | **2,104 kcal** |
    | **Walked this week** | **9.3 of 29 km** |
+   | **Walking left today** | **1.2 km** (or **✓ done, 0.3 km extra**) |
+   | **Walking left this week** | **19.7 km** |
 
    [11 November 2026](https://trello.com/c/...)
+
+   **Walking left** rows: the user asked (30 Nov 2026) to always see how much walking is left
+   whenever a walk is logged. Today's target = (29 km − km walked earlier this week, before
+   today) ÷ days left in the week including today (e.g. Monday: 29 ÷ 7 = 4.14 km). Left today
+   = today's target − km walked today; if it's reached, show "✓ done" and the extra km.
+   Left this week = 29 − km walked this week. Include these rows in every reply that has a walk.
 
    Reply in the language the user wrote in (Bulgarian or English). If something fails
    (e.g. a Trello write), say so in one line instead.
