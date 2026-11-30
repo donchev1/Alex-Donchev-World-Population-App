@@ -31,13 +31,13 @@ day-by-day section, but don't score them. Weeks before 23 Nov used four goals.
 
 - Goal: **83.0 kg by 31 December 2026**.
 - Readings so far: 87.9 kg (Mon 2 Nov), 87.0 kg (Mon 9 Nov), 87.1 kg (Thu 12 Nov),
-  86.8 kg (Mon 16 Nov), 86.3 kg (Mon 23 Nov). Add new readings here when the user gives them.
+  86.8 kg (Mon 16 Nov), 86.3 kg (Mon 23 Nov), 85.4 kg (Mon 30 Nov). Add new readings here when the user gives them.
 - Original plan from 9 Nov: about 540 g a week. Monday targets:
   16 Nov 86.5 · 23 Nov 85.9 · 30 Nov 85.4 · 7 Dec 84.8 · 14 Dec 84.3 · 21 Dec 83.8 ·
   28 Dec 83.2 · 31 Dec 83.0.
-- On 23 Nov the user was 0.4 kg behind (86.3 vs 85.9). Required pace from 86.3 kg is now
-  about **610 g a week** (87 g a day, ~670 kcal/day deficit); catch-up target for Mon 30 Nov
-  is **85.7 kg**. If the user is behind, recalculate from the latest weight.
+- On 30 Nov the user was back on plan (85.4 = target) after losing 0.9 kg in a week.
+  Required pace from 85.4 kg is about **545 g a week** (~600 kcal/day deficit); next target
+  Mon 7 Dec 84.8 kg. If the user falls behind, recalculate from the latest weight.
 - User profile: 33 years, 175 cm. Estimated maintenance about 2,500–2,800 kcal/day.
 - Remind them that day-to-day swings of 0.5–2 kg are water/salt; compare Monday weigh-ins.
 
@@ -87,8 +87,7 @@ Publish a new Artifact each week, titled `Weekly Goals D–D Mon` (e.g. `Weekly 
 5. Mention in the reply how many cards moved.
 
 Moved on 22 Nov 2026: 4–15 Nov (3 Nov was already gone from Tasks).
-Moved on 29 Nov 2026 (Sunday evening): 16–28 Nov. The 29 Nov card stayed in Tasks because
-the user was still logging that day; move it on the next run.
+Moved on 29 Nov 2026 (Sunday evening): 16–28 Nov. The 29 Nov card was moved on 30 Nov.
 
 ## Past reports
 
