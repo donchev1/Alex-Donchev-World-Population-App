@@ -111,7 +111,7 @@ replaces the one here (update this table).
 | Food | kcal per 100 g | Source |
 |---|---|---|
 | Мусака (moussaka with mince and potatoes) | 165 (estimate) | Researched: store moussaka 168, home recipes 133–165 (health-diet.ru) |
-| White bread (бял хляб) | 250 | User's bread |
+| Bread / хляб (white bread, бял хляб) | 257 | User's bread (was 250 until 3 Dec 2026) |
 | Feta / сирене | 243 | User's cheese |
 | Соленки | 456 | User's product |
 | Чипс | 465 | User's product |
