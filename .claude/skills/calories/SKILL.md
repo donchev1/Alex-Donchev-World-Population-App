@@ -79,6 +79,9 @@ board and its "Tasks" list by name instead.
    One row per item added in this request, then a **Total** row, then a **Left** row,
    then the Trello card link on its own line:
 
+   **Never list the day's earlier foods.** Only the items saved in this request
+   (the user asked for this on 7 Dec 2026).
+
    | Item added | Calories |
    |---|---|
    | 100 g bread | about 265 kcal |
