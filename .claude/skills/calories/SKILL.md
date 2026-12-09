@@ -128,6 +128,8 @@ replaces the one here (update this table).
 | Тиквеник (pumpkin, sugar, walnuts, filo pastry) | 280 (estimate) | Typical home recipes 250–300 |
 | Кашкавал (yellow cheese) | 334 | User's cheese |
 | Garlic sauce / чеснов сос (user's: 400 g yogurt 64/100 g + 50 ml homemade mayo) | 134 per 100 ml | User's recipe, 7 Dec 2026 |
+| Dunavia cheese (Дунавия) | 237 | User's cheese, 9 Dec 2026 |
+| Топено сирене (processed cheese) | 212 | User's cheese, 7 Dec 2026 |
 
 ## Rules
 
