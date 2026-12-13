@@ -92,7 +92,9 @@ Publish a new Artifact each week, titled `Weekly Goals D–D Mon` (e.g. `Weekly 
 Moved on 22 Nov 2026: 4–15 Nov (3 Nov was already gone from Tasks).
 Moved on 29 Nov 2026 (Sunday evening): 16–28 Nov. The 29 Nov card was moved on 30 Nov.
 Moved on 6 Dec 2026 (Sunday evening): 30 Nov–5 Dec (pos 900000030–35). The 6 Dec card was moved
-on 7 Dec (pos 900000036); continue with 900000037+.
+on 7 Dec (pos 900000036).
+Moved on 13 Dec 2026 (Sunday evening): 7–12 Dec (pos 900000037–42). The 13 Dec card stays in
+Tasks until Monday; move it with pos 900000043, then continue with 900000044+.
 
 ## Past reports
 
@@ -103,5 +105,6 @@ on 7 Dec (pos 900000036); continue with 900000037+.
 | 16–22 Nov 2026 | 101% (run 100, walk 105, train 100, game dev 100) | https://claude.ai/artifact/H2HMz5bVHyccBHNt63cDk4 |
 | 23–29 Nov 2026 | 101% (walk 103, train 100, game dev 100; no running goal) | https://claude.ai/artifact/D88WHZJDKcDKuaiBvsUf9y |
 | 30 Nov–6 Dec 2026 | 123% (walk 102, train 86 – no shoulders, game dev 180) | https://claude.ai/artifact/5UJGARBLMLnCJLBEyRe1Aa |
+| 7–13 Dec 2026 | 135% (walk 110, train 100, game dev 194) | https://claude.ai/artifact/Aogk6g4WJ6New8d32mktXj |
 
-Add each new week to this table. Average calories: 2–8 Nov 1,736 kcal/day; 9–15 Nov 1,923 kcal/day; 16–22 Nov 1,865 kcal/day; 23–29 Nov 1,846 kcal/day; 30 Nov–6 Dec 1,876 kcal/day (daily limit 1,800; 1,455 on 26–29 Nov).
+Add each new week to this table. Average calories: 2–8 Nov 1,736 kcal/day; 9–15 Nov 1,923 kcal/day; 16–22 Nov 1,865 kcal/day; 23–29 Nov 1,846 kcal/day; 30 Nov–6 Dec 1,876 kcal/day; 7–13 Dec 1,478 kcal/day (daily limit 1,800; 1,455 on 26–29 Nov; 1,500 on 7–13 Dec).
