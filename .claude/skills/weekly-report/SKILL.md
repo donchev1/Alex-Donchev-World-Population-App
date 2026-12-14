@@ -31,14 +31,14 @@ day-by-day section, but don't score them. Weeks before 23 Nov used four goals.
 
 - Goal: **83.0 kg by 31 December 2026**.
 - Readings so far: 87.9 kg (Mon 2 Nov), 87.0 kg (Mon 9 Nov), 87.1 kg (Thu 12 Nov),
-  86.8 kg (Mon 16 Nov), 86.3 kg (Mon 23 Nov), 85.4 kg (Mon 30 Nov), 85.8 kg (Mon 7 Dec). Add new readings here when the user gives them.
+  86.8 kg (Mon 16 Nov), 86.3 kg (Mon 23 Nov), 85.4 kg (Mon 30 Nov), 85.8 kg (Mon 7 Dec), 83.8 kg (Mon 14 Dec). Add new readings here when the user gives them.
 - Original plan from 9 Nov: about 540 g a week. Monday targets:
   16 Nov 86.5 · 23 Nov 85.9 · 30 Nov 85.4 · 7 Dec 84.8 · 14 Dec 84.3 · 21 Dec 83.8 ·
   28 Dec 83.2 · 31 Dec 83.0.
-- On 7 Dec the user was 1.0 kg behind (85.8 vs 84.8), up 0.4 kg after a weekend ~890 kcal
-  over the limit. Required pace from 85.8 kg is about **820 g a week** (2.8 kg in 24 days,
-  ~900 kcal/day deficit); next target Mon 14 Dec 85.0 kg. If the user falls behind,
-  recalculate from the latest weight.
+- On 14 Dec the user was 83.8 kg: −2.0 kg in a week (1,478 kcal/day average) and 1.2 kg ahead
+  of that week's recalculated target (85.0). Still to lose 0.8 kg in 17 days (~330 g/week).
+  Current targets: Mon 21 Dec 83.5 · Mon 28 Dec 83.2 · Thu 31 Dec 83.0. If the user falls
+  behind, recalculate from the latest weight.
 - User profile: 33 years, 175 cm. Estimated maintenance about 2,500–2,800 kcal/day.
 - Do **not** call the user's weight loss "water weight" or add water/salt caveats. They have
   been dieting steadily since early November and the weekly drops are real progress. Just
@@ -94,7 +94,7 @@ Moved on 29 Nov 2026 (Sunday evening): 16–28 Nov. The 29 Nov card was moved on
 Moved on 6 Dec 2026 (Sunday evening): 30 Nov–5 Dec (pos 900000030–35). The 6 Dec card was moved
 on 7 Dec (pos 900000036).
 Moved on 13 Dec 2026 (Sunday evening): 7–12 Dec (pos 900000037–42). The 13 Dec card stays in
-Tasks until Monday; move it with pos 900000043, then continue with 900000044+.
+Tasks until Monday; it was moved on 14 Dec with pos 900000043. Continue with 900000044+.
 
 ## Past reports
 
