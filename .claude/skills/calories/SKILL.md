@@ -96,8 +96,9 @@ board and its "Tasks" list by name instead.
    - The **Total** row is just labelled "Total" (no date) and is the same number as the
      `TOTAL today` item from step 5 (the whole day, not just this request).
    - The **Left** row is the user's **daily limit** minus the Total. The normal limit is
-     **1,800 kcal**. **Current limit: 1,500 kcal per day for the week of 7–13 December 2026**
-     (the user's new goal for this week; ask before going back to 1,800 on 14 Dec).
+     **1,800 kcal**. **Current limit: 1,500 kcal per day for the week of 14–20 December 2026**
+     (also used 7–13 Dec; the user chose to keep it on 14 Dec. Ask on Mon 21 Dec whether
+     to keep it or go back to 1,800).
      Past temporary limit: 1,455 kcal on 26–29 Nov 2026.
      If they are over the limit, show it as `**over by N kcal**` instead.
      (Update the 1,800 here if the user sets a new daily limit.)
