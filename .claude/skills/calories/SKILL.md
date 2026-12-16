@@ -132,6 +132,7 @@ replaces the one here (update this table).
 | Dunavia cheese (Дунавия) | 237 | User's cheese, 9 Dec 2026 |
 | Топено сирене (processed cheese) | 212 | User's cheese, 7 Dec 2026 |
 | Philadelphia cheese with herbs | 212 | User's cheese, 10 Dec 2026 |
+| Wrap / tortilla (user's, 35 g each) | 279 (98 kcal per wrap) | User's wraps, 14 Dec 2026 |
 
 ## Rules
 
